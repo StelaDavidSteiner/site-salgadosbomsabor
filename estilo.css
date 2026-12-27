@@ -1067,3 +1067,41 @@ button:focus-visible {
     }
 
 }
+/* Ajustes solicitados para os preços do cardápio */
+.menu-card-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: baseline;
+    column-gap: 12px;
+    row-gap: 8px;
+}
+
+.menu-card-top h3 {
+    min-width: 0;
+}
+
+.menu-card-top .menu-price,
+.menu-price small {
+    white-space: nowrap;
+}
+
+/* Observação do card de sanduíches */
+.menu-list-priced .menu-observation {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding-top: 10px;
+    color: var(--orange-cta);
+    font-weight: 800;
+    border-top: none;
+    border-bottom: none;
+}
+
+/* Em telas pequenas, os preços ficam um abaixo do outro */
+@media (max-width: 640px) {
+    .menu-card-top {
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: start;
+        align-items: start;
+    }
+}
