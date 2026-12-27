@@ -1067,7 +1067,6 @@ button:focus-visible {
     }
 
 }
-/* Ajustes solicitados para os preços do cardápio */
 .menu-card-top {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto auto;
@@ -1085,7 +1084,6 @@ button:focus-visible {
     white-space: nowrap;
 }
 
-/* Observação do card de sanduíches */
 .menu-list-priced .menu-observation {
     display: block;
     width: 100%;
@@ -1096,8 +1094,6 @@ button:focus-visible {
     border-top: none;
     border-bottom: none;
 }
-
-/* Em telas pequenas, os preços ficam um abaixo do outro */
 @media (max-width: 640px) {
     .menu-card-top {
         grid-template-columns: minmax(0, 1fr);
